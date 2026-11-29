@@ -64,8 +64,8 @@ async (conn, mek, m, { from, pushname, reply }) => {
         });
 
         // Config variables setup
-        const botName = config.BOT_NAME || "MUDASIR MD";
-        const ownerName = config.OWNER_NAME || "MUDASIR TECH x";
+        const botName = config.BOT_NAME || "MAFIA-MD";
+        const ownerName = config.OWNER_NAME || "MAFIA-TECH x";
         const uptime = runtime(process.uptime());
         const ramUsed = (process.memoryUsage().heapUsed / 1024 / 1024).toFixed(2);
         const totalRam = (os.totalmem() / 1024 / 1024 / 1024).toFixed(2);
@@ -76,18 +76,18 @@ async (conn, mek, m, { from, pushname, reply }) => {
 
 ──────── *SYSTEM INFO* ────────
 
-👤 *Owner:* ${MUDASIR TECH x}
-🤖 *Bot Name:* ${MUDASIR-MD}
+👤 *Owner:* ${MAFIA-TECH x}
+🤖 *Bot Name:* ${MAFIA-MD}
 ⚡ *Uptime:* ${uptime}
 📌 *Commands:* ${Object.keys(commands).length}
 🌐 *Mode:* ${config.MODE || "Public"}
 💻 *RAM:* ${ramUsed} MB / ${totalRam} GB
 ${menuSections}
 ───────────────────────────────
-> *✨ Powered by ${MUDASIR TECH x} ✨*`;
+> *✨ Powered by ${MAFIA-TECH x} ✨*`;
 
         // Image URL Selection (Fallback set to requested catbox link)
-        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/TDb3106c/mudasirmd.jpg";
+        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/qLBWCqbW/mudasirmd.jpg";
 
         // Menu Image Message
         await conn.sendMessage(from, { 
@@ -106,7 +106,7 @@ ${menuSections}
         }, { quoted: mek });
 
     } catch (e) { 
-        const botName = config.BOT_NAME || "MUDASIR-MD";
-        reply(`❌ *Error:* ${e.message}\n\n*_Powered by ${MUDASIR-MD}_*`); 
+        const botName = config.BOT_NAME || "MAFIA-MD";
+        reply(`❌ *Error:* ${e.message}\n\n*_Powered by ${MAFIA-MD}_*`); 
     } 
 });
