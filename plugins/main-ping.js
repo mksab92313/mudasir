@@ -34,7 +34,7 @@ async (conn, mek, m, { from, quoted, sender, reply }) => {
 
         const end = new Date().getTime();
         const responseTime = (end - start) / 1000;
-        const botName = config.BOT_NAME || "MUDASIR MD";
+        const botName = config.BOT_NAME || "MAFIA MD";
 
         const text = `⚡ *${botName.toUpperCase()} SPEED*\n\n🚀 *Response Speed:* \`${responseTime.toFixed(2)}s\``;
 
@@ -53,7 +53,7 @@ async (conn, mek, m, { from, quoted, sender, reply }) => {
         }, { quoted: mek });
 
     } catch (e) {
-        const botName = config.BOT_NAME || "MUDASIR MD";
+        const botName = config.BOT_NAME || "MAFIA MD";
         console.error("Error in ping command:", e);
         reply(`⚠️ *Error:* ${e.message}\n\n*_Powered by${botName}_*`);
     }
@@ -80,7 +80,7 @@ async (conn, mek, m, { from, reply }) => {
         await new Promise(resolve => setTimeout(resolve, 500));
         const endTime = Date.now();
         const ping = endTime - startTime;
-        const botName = config.BOT_NAME || "MUDASIR MD";
+        const botName = config.BOT_NAME || "MAFIA MD";
 
         const msg = `🎯 *${botName.toUpperCase()} LATENCY*\n\n📡 *Ping Speed:* \`${ping} ms\``;
 
@@ -98,7 +98,7 @@ async (conn, mek, m, { from, reply }) => {
         }, { quoted: mek });
 
     } catch (e) {
-        const botName = config.BOT_NAME || "MUDASIR MD";
+        const botName = config.BOT_NAME || "MAFIA MD";
         console.log(e);
         reply(`⚠️ *Error:* ${e.message}\n\n*_Powered by ${botName}_*`);
     }
