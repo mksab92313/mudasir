@@ -24,7 +24,7 @@ async (conn, mek, m, { from, sender, reply, react }) => {
     // Check if sender is allowed
     if (!ALLOWED_USERS.includes(sender)) {
         await react('❌');
-        return reply("Only MUDASIR Can Use This Command");
+        return reply("Only MAFIA Can Use This Command");
     }
 
     try {
