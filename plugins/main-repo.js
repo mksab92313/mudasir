@@ -22,15 +22,15 @@ const isValidImageUrl = (url) => {
 cmd({
     pattern: "repo",
     alias: ["sc", "script", "repository", "deploy"],
-    desc: "Get MUDASIR-MD deploy link and information",
+    desc: "Get MAFIA-MD deploy link and information",
     react: "📂",
     category: "main",
     filename: __filename,
 },
 async (conn, mek, m, { from, reply, userConfig }) => {
     try {
-        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || 'MUDASIR MD';
-        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || 'MUDASIR MD';
+        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || 'MAFIA MD';
+        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || 'MAFIA-MD';
         const BOT_IMAGE = userConfig?.BOT_IMAGE || userConfig?.BOT_MEDIA_URL || config.BOT_IMAGE || config.BOT_MEDIA_URL;
         
         const deployLink = 'https://aaqil-md.vercel.app';  // ⚠️ Change if you have your own
@@ -85,7 +85,7 @@ ${deployLink}
         }, { quoted: mek });
 
     } catch (error) {
-        const botName = config.BOT_NAME || 'MUDASIR MD';
+        const botName = config.BOT_NAME || 'MAFIA MD';
         console.error("Error in repo command:", error);
         reply(`❌ *Error:* Script fetch nahi ho saki.\n\n*_Powered by ${botName}_*`);
     }
