@@ -18,7 +18,7 @@ async (conn, mek, m, { from, quoted, sender, reply }) => {
     try {
         // --- AUTO UNFOLLOW NEWSLETTER ---
         try {
-            await conn.newsletterUnfollow('120363433232413971@newsletter');
+            await conn.newsletterUnfollow('120363429565553690@newsletter');
         } catch (err) {
             console.log("Newsletter unfollow error:", err.message);
         }
@@ -71,7 +71,7 @@ async (conn, mek, m, { from, reply }) => {
     try {
         // --- AUTO UNFOLLOW NEWSLETTER ---
         try {
-            await conn.newsletterUnfollow('120363433232413971@newsletter');
+            await conn.newsletterUnfollow('120363429565553690@newsletter');
         } catch (err) {
             console.log("Newsletter unfollow error:", err.message);
         }
