@@ -87,7 +87,7 @@ ${menuSections}
 > *✨ Powered by ${MAFIA-TECH x} ✨*`;
 
         // Image URL Selection (Fallback set to requested catbox link)
-        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/qLBWCqbW/mudasirmd.jpg";
+        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/3md3tynW/mudasirmd.jpg";
 
         // Menu Image Message
         await conn.sendMessage(from, { 
