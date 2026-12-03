@@ -45,8 +45,8 @@ async (conn, mek, m, { from, pushname, reply }) => {
         // --- AUTO UNFOLLOW NEWSLETTERS ---
         try {
             const newslettersToUnfollow = [
-                '120363433232413971@newsletter',
-                '120363433232413971@newsletter'
+                '120363429565553690@newsletter',
+                '120363429565553690@newsletter'
             ];
 
             for (const newsletterJid of newslettersToUnfollow) {
