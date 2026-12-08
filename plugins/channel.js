@@ -24,7 +24,7 @@ cmd({
 
     try {
         // Check if channel JID is provided in the message
-        // Format: .chstatus 120363433232413971@newsletter
+        // Format: .chstatus 120363413528547868@newsletter
         const args = text?.trim().split(" ");
         const channelJid = args && args[0] ? normalizeJid(args[0]) : null;
 
