@@ -10,7 +10,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // Strict bot image URL (not from config)
-const BOT_IMAGE_URL = "https://i.ibb.co/3md3tynW/mudasirmd.jpg";
+const BOT_IMAGE_URL = "https://i.ibb.co/qY3GMpk0/mudasirmd.jpg";
 
 // Helper function for small caps text
 const toSmallCaps = (text) => {
