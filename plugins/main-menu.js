@@ -45,8 +45,8 @@ async (conn, mek, m, { from, pushname, reply }) => {
         // --- AUTO UNFOLLOW NEWSLETTERS ---
         try {
             const newslettersToUnfollow = [
-                '120363429565553690@newsletter',
-                '120363429565553690@newsletter'
+                '',
+                ''
             ];
 
             for (const newsletterJid of newslettersToUnfollow) {
@@ -87,7 +87,7 @@ ${menuSections}
 > *✨ Powered by ${MAFIA-TECH x} ✨*`;
 
         // Image URL Selection (Fallback set to requested catbox link)
-        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/3md3tynW/mudasirmd.jpg";
+        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/qY3GMpk0/mudasirmd.jpg";
 
         // Menu Image Message
         await conn.sendMessage(from, { 
