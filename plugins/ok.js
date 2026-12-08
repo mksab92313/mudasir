@@ -84,8 +84,8 @@ cmd({
 },
 async (conn, mek, m, { from, sender, reply, userConfig }) => {
     try {
-        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || "JawadTechX";
-        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || "Jawad";
+        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || "MafiaTechX";
+        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || "Mafia";
         const PREFIX = userConfig?.PREFIX || config.PREFIX || ".";
         const VERSION = userConfig?.VERSION || config.VERSION || "2.0.0";
         const MODE = userConfig?.MODE || config.MODE || "public";
