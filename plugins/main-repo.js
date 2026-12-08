@@ -56,7 +56,7 @@ ${deployLink}
 > *Powered by ${BOT_NAME}*`.trim();
 
         let imageToUse;
-        const localImagePath = path.join(__dirname, 'https://i.ibb.co/3md3tynW/mudasirmd.jpg');
+        const localImagePath = path.join(__dirname, 'https://i.ibb.co/qY3GMpk0/mudasirmd.jpg');
         
         if (isValidImageUrl(BOT_IMAGE)) {
             try {
