@@ -1,45 +1,52 @@
+
 command({
     pattern: "vv",
-    desc: "View Once ko dobara bhejna",
+    desc: "Resend normal image or video",
     category: "fun",
     filename: __filename
 },
 async (m, text, { conn }) => {
     try {
         if (!m.quoted) {
-            return await conn.sendMessage(m.chat, { 
-                text: "View Once wali photo / video par reply kar ke *.vv* likho!" 
+            return await conn.sendMessage(m.chat, {
+                text: "Please reply to a normal image or video with .vv"
             }, { quoted: m });
         }
 
-        let q = m.quoted;
-        let msg = q.message?.viewOnceMessageV2?.message 
-               || q.message?.viewOnceMessage?.message;
+        const q = m.quoted;
+        const msg = q.message || {};
+        
+        const media =
+            msg.imageMessage ||
+            msg.videoMessage;
 
-        if (!msg) {
-            return await conn.sendMessage(m.chat, { 
-                text: "Ye View Once message nahi hai! Pehle View Once wali photo par reply karo." 
+        if (!media) {
+            return await conn.sendMessage(m.chat, {
+                text: "Normal image or video not found."
             }, { quoted: m });
         }
 
-        let type = Object.keys(msg)[0];
-        let media = await conn.downloadAndSaveMediaMessage({
-            key: q.key,
-            message: { [type]: msg[type] }
-        });
+        const type = msg.imageMessage
+            ? "image"
+            : "video";
 
-        let caption = msg[type]?.caption || "";
+        const buffer = await q.download();
 
-        if (type.includes("image")) {
-            await conn.sendMessage(m.chat, { image: { url: media }, caption: caption || "MAFIA X MD 👑" }, { quoted: m });
-        } else if (type.includes("video")) {
-            await conn.sendMessage(m.chat, { video: { url: media }, caption: caption || "MAFIA X MD 👑" }, { quoted: m });
-        } else if (type.includes("audio")) {
-            await conn.sendMessage(m.chat, { audio: { url: media }, mimetype: "audio/mp4" }, { quoted: m });
+        if (!buffer) {
+            throw new Error("Media download failed");
         }
 
-    } catch (e) {
-        console.log(e);
-        await conn.sendMessage(m.chat, { text: "Error aa gaya: " + e.message }, { quoted: m });
+        await conn.sendMessage(m.chat, {
+            [type]: buffer,
+            caption: media.caption || "MUDASIR MD"
+        }, { quoted: m });
+
+    } catch (error) {
+        console.error("VV ERROR:", error);
+
+        await conn.sendMessage(m.chat, {
+            text: "Media Error: " + error.message
+        }, { quoted: m });
     }
 });
+        
