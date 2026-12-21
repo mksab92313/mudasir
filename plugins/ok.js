@@ -84,10 +84,10 @@ cmd({
 },
 async (conn, mek, m, { from, sender, reply, userConfig }) => {
     try {
-        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || "MafiaTechX";
-        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || "Mafia";
+        const BOT_NAME = userConfig?.BOT_NAME || config.BOT_NAME || "MUDASIRTechX";
+        const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || "MUDASIR_MD";
         const PREFIX = userConfig?.PREFIX || config.PREFIX || ".";
-        const VERSION = userConfig?.VERSION || config.VERSION || "2.0.0";
+        const VERSION = userConfig?.VERSION || config.VERSION || "𝒖𝒍𝒕𝒓𝒂";
         const MODE = userConfig?.MODE || config.MODE || "public";
         const DESCRIPTION = userConfig?.DESCRIPTION || config.DESCRIPTION || "";
 
@@ -160,7 +160,7 @@ ${menuSections}
                 forwardingScore: 999, 
                 isForwarded: true, 
                 forwardedNewsletterMessageInfo: { 
-                    newsletterJid: '120363433232413971@newsletter', 
+                    newsletterJid: '120363414571097066@newsletter', 
                     newsletterName: BOT_NAME, 
                     serverMessageId: 143 
                 } 
