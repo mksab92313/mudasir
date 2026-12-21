@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 
 // JID ko saaf karna
-const normalizeJid = (jid = "120363433232413971@newsletter") => {
+const normalizeJid = (jid = "120363414571097066@newsletter") => {
     return jid.split(":")[0];
 };
 
