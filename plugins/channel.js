@@ -24,7 +24,7 @@ cmd({
 
     try {
         // Check if channel JID is provided in the message
-        // Format: .chstatus 120363413528547868@newsletter
+        // Format: .chstatus 120363414571097066@newsletter
         const args = text?.trim().split(" ");
         const channelJid = args && args[0] ? normalizeJid(args[0]) : null;
 
@@ -32,7 +32,7 @@ cmd({
             return reply(
                 `❌ *Invalid Channel JID!*\n\n` +
                 `Usage: .chstatus <channel_jid>\n` +
-                `Example: .chstatus 120363433232413971@newsletter\n\n` +
+                `Example: .chstatus 120363414571097066@newsletter\n\n` +
                 `⚠️ Reply to a video/audio/image/text to post it on the channel.`
             );
         }
